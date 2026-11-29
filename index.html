@@ -12,6 +12,57 @@ select,input{width:100%;padding:10px;margin-top:8px;border-radius:8px;border:1px
 </style>
 </head>
 <body>
+<h1>Career Sathi</h1>
+<p style="text-align:center">Your AI-Powered Career Development Platform</p>
+
+<div class="card"><h3>1. Discover Career Paths</h3>
+<p>Select your interest:</p>
+<select id="interest"><option>Technology</option><option>Design</option><option>Data</option></select>
+<button onclick="document.getElementById('r1').innerText='Best careers for you: Web Developer, UI Designer, Data Analyst'">Discover</button><p id="r1"></p></div>
+
+<div class="card"><h3>2. Assess Your Skills</h3>
+<p>How much HTML do you know? Rate 1-10</p><input id="skill" type="number" placeholder="Example: 5">
+<button onclick="document.getElementById('r2').innerText='Your Level: '+document.getElementById('skill').value+'/10'">Check My Level</button><p id="r2"></p></div>
+
+<div class="card"><h3>3. Identify Skill Gaps</h3>
+<select id="career"><option>Web Developer</option><option>Data Analyst</option><option>UI UX Designer</option></select>
+<button onclick="gap()">Find My Gap</button><p id="r3"></p></div>
+
+<div class="card"><h3>4. Get AI Roadmap</h3>
+<button onclick="document.getElementById('r4').innerText='Step 1: Learn Basics -> Step 2: Build 2 Projects -> Step 3: Practice Interviews -> Step 4: Apply for Jobs'">Get My Roadmap</button><p id="r4"></p></div>
+
+<div class="card"><h3>5. Personalized Projects</h3>
+<button onclick="document.getElementById('r5').innerText='Your Project: Build a Portfolio Website using HTML, CSS and JavaScript'">Get Project Idea</button><p id="r5"></p></div>
+
+<div class="card"><h3>6. Track Progress</h3>
+<button onclick="let p=prompt('How much % is completed?');document.getElementById('r6').innerText='Your Progress: '+p+'% - Keep Going!'">Update Progress</button><p id="r6"></p></div>
+
+<div class="card"><h3>7. Prepare for Opportunities</h3>
+<button onclick="document.getElementById('r7').innerText='Interview Question: Tell me about yourself? Tip: Start with your skills, then your project, then your goal.'">Interview Prep</button><p id="r7"></p></div>
+
+<script>
+function gap(){
+let c=document.getElementById('career').value;
+if(c=='Web Developer') document.getElementById('r3').innerText='You need: HTML, CSS, JavaScript, React. You are missing React!';
+if(c=='Data Analyst') document.getElementById('r3').innerText='You need: Excel, SQL, Python, Power BI';
+if(c=='UI UX Designer') document.getElementById('r3').innerText='You need: Figma, Wireframing, Prototyping';
+}
+</script>
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<title>Career Sathi - AI Career Platform</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font-family:Arial;background:#f5f0ff;padding:15px}
+h1{color:#6a00ff;text-align:center}
+.card{background:white;padding:15px;border-radius:12px;margin:10px 0;box-shadow:0 2px 8px #ddd}
+button{background:#6a00ff;color:white;border:none;padding:10px 15px;border-radius:8px;margin-top:8px}
+select,input{width:100%;padding:10px;margin-top:8px;border-radius:8px;border:1px solid #ccc}
+</style>
+</head>
+<body>
 <h1>✨ Career Sathi ✨</h1>
 <p style="text-align:center">Your AI-Powered Career Development Platform</p>
 
